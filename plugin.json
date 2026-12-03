@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "data-lighthouse",
+  "version": "1.0.0",
+  "description": "Read Data Lighthouse pricing, sample demo metrics and guides via MCP. Next.js SaaS analytics dashboard.",
+  "homepage": "https://datalighthouse.dev",
+  "repository": "https://github.com/vadi25/data-lighthouse-agent"
+}
